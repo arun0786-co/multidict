@@ -358,7 +358,7 @@ jobs:
             matrix.debug
           }}
     - name: Install dependencies
-      uses: py-actions/py-dependency-install@v4
+      uses: py-actions/py-dependency-install@30aa0023464ed4b5b116bd9fbdab87acf01a484e # v4
       with:
         path: requirements/pytest.txt
     - name: Determine pre-compiled compatible wheel
